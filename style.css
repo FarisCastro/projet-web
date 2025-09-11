@@ -10,3 +10,8 @@ button {
     border: none;
     cursor: pointer;
 }
+button {
+    background-color: red;
+    font-size: 16px;
+    padding: 12px;
+}
